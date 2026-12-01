@@ -1,0 +1,552 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160b10">
+    <meta name="description" content="A beautiful birthday surprise made with love by Nicholas for Cynthia.">
+    <title>For Cynthia, With Love ❤️</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- BACKGROUND EFFECTS -->
+    <div class="background-glow"></div>
+    <div id="floatingHearts" class="floating-hearts"></div>
+
+    <!-- INTRO SCREEN -->
+    <div class="intro-screen" id="introScreen">
+        <div class="intro-content">
+            <div class="intro-heart">♥</div>
+            <span class="eyebrow">A SPECIAL SURPRISE FOR YOU</span>
+            <h1>For My Beautiful<br><span>Cynthia</span></h1>
+            <p>Before you enter, promise me you'll smile..</p>
+            <button class="gold-button intro-button" id="enterButton">
+                I Promise ❤️
+            </button>
+            <div class="intro-footer">Made with love by Nicholas</div>
+        </div>
+    </div>
+
+    <!-- MAIN WEBSITE -->
+    <div id="mainWebsite" class="main-website">
+
+        <!-- NAVIGATION -->
+        <header class="navbar">
+            <a href="#home" class="logo">N<span>♥</span>C</a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#story">Our Story</a>
+                <a href="#memories">Memories</a>
+                <a href="#letters">Love Letters</a>
+                <a href="#questions">Questions</a>
+                <a href="#reply">Your Message</a>
+            </nav>
+        </header>
+
+        <!-- HERO -->
+        <main>
+            <section class="hero-section" id="home">
+                <div class="hero-content">
+                    <span class="eyebrow">A DAY AS SPECIAL AS YOU</span>
+
+                    <h1>Happy Coming Birthday,<br>
+                        <span>My ❤️ Cynthia</span>
+                    </h1>
+
+                    <p class="hero-description">
+                        To the girl who makes my world a little brighter,
+                        my days a little sweeter and my heart a little happier.
+                        Today is all about you, Baby.
+                    </p>
+
+                    <div class="hero-signature">
+                        With love, Nicholas <span>♥</span>
+                    </div>
+
+                    <a href="#story" class="gold-button hero-button">
+                        Explore Your Surprise ↓
+                    </a>
+                </div>
+
+                <div class="hero-decoration">
+                    <div class="hero-ring ring-one"></div>
+                    <div class="hero-ring ring-two"></div>
+                    <div class="hero-heart">♥</div>
+                    <div class="hero-small-text">YOU ARE SPECIAL</div>
+                </div>
+            </section>
+
+            <!-- COUNTDOWN -->
+            <section class="countdown-section">
+                <span class="eyebrow">COUNTING BEAUTIFUL MOMENTS</span>
+                <h2>Until Your Special Day</h2>
+
+                <div class="countdown-grid">
+                    <div class="countdown-item">
+                        <strong id="days">--</strong>
+                        <span>Days</span>
+                    </div>
+                    <div class="countdown-item">
+                        <strong id="hours">--</strong>
+                        <span>Hours</span>
+                    </div>
+                    <div class="countdown-item">
+                        <strong id="minutes">--</strong>
+                        <span>Minutes</span>
+                    </div>
+                    <div class="countdown-item">
+                        <strong id="seconds">--</strong>
+                        <span>Seconds</span>
+                    </div>
+                </div>
+
+                <p id="countdownMessage" class="countdown-message">
+                    Every moment is worth celebrating with you. ❤️
+                </p>
+            </section>
+
+            <!-- OUR STORY -->
+            <section class="story-section section-padding" id="story">
+                <div class="section-heading">
+                    <span class="eyebrow">A LITTLE NOTE FROM NICHOLAS</span>
+                    <h2>My Beautiful <span>Love Story</span></h2>
+                    <p>Some people make life more beautiful simply by being in it.</p>
+                </div>
+
+                <div class="story-card">
+                    <div class="story-icon">♥</div>
+                    <p>
+                        My dearest Cynthia,
+                        <br><br>
+                        I may not always have the perfect words to express
+                        everything in my heart, but I want you to know that
+                        you are genuinely special to me.
+                        <br><br>
+                        Your smile, your presence, your personality and the
+                        little things that make you who you are mean more
+                        than you probably realise.
+                        <br><br>
+                        I hope this new upcoming chapter of your life brings you
+                        happiness, peace, success, good health and countless
+                        reasons to smile.
+                        <br><br>
+                        Never stop believing in yourself. Never stop chasing
+                        your dreams. And never forget that someone is wishing
+                        you the very best.
+                        <br><br>
+                        Happy coming birthday, my Baby. ❤️
+                    </p>
+                    <div class="story-signature">Forever sending love, Nicholas.</div>
+                </div>
+            </section>
+
+            <!-- MUSIC PLAYER -->
+            <section class="music-section section-padding" id="music">
+                <div class="section-heading">
+                    <span class="eyebrow">A SOUNDTRACK FOR YOU</span>
+                    <h2>Our Little <span>Love Playlist</span></h2>
+                    <p>Let the music say what words sometimes cannot.</p>
+                </div>
+
+                <div class="music-player">
+                    <div class="music-art">
+                        <div class="music-vinyl">♥</div>
+                    </div>
+
+                    <div class="music-details">
+                        <span class="eyebrow">NOW PLAYING</span>
+                        <h3 id="songTitle">Our First Song</h3>
+                        <p id="songArtist">A little music for Cynthia</p>
+
+                        <audio id="audioPlayer" preload="metadata"></audio>
+
+                        <div class="music-progress">
+                            <span id="currentTime">0:00</span>
+                            <input type="range" id="progressBar" min="0" max="100" value="0">
+                            <span id="duration">0:00</span>
+                        </div>
+
+                        <div class="music-controls">
+                            <button id="previousSong" aria-label="Previous song">|◀</button>
+                            <button id="playPause" class="play-button" aria-label="Play music">▶</button>
+                            <button id="nextSong" aria-label="Next song">▶|</button>
+                        </div>
+
+                        <div class="volume-control">
+                            <span>Volume</span>
+                            <input type="range" id="volumeBar" min="0" max="1" step="0.05" value="0.7">
+                        </div>
+                    </div>
+                </div>
+                <p class="music-note">Add your favourite songs to the music folder to complete the playlist.</p>
+            </section>
+
+            <!-- PHOTO GALLERY -->
+            <section class="memories-section section-padding" id="memories">
+                <div class="section-heading">
+                    <span class="eyebrow">LITTLE MOMENTS, BIG MEMORIES</span>
+                    <h2>Beautiful <span>Memories</span></h2>
+                    <p>A few pictures to celebrate the beautiful person you are.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <button class="gallery-item" data-image="assets/images/photo1.jpg" data-caption="A beautiful smile ❤️">
+                        <img src="assets/images/photo1.jpg" alt="Cynthia memory one" loading="lazy">
+                        <span>A beautiful smile</span>
+                    </button>
+
+                    <button class="gallery-item" data-image="assets/images/photo2.jpg" data-caption="One of my favourite moments 💕">
+                        <img src="assets/images/photo2.jpg" alt="Cynthia memory two" loading="lazy">
+                        <span>Unforgettable</span>
+                    </button>
+
+                    <button class="gallery-item" data-image="assets/images/photo3.jpg" data-caption="Simply unforgettable 🥰">
+                        <img src="assets/images/photo3.jpg" alt="Cynthia memory three" loading="lazy">
+                        <span>Favourite moments</span>
+                    </button>
+
+                    <button class="gallery-item" data-image="assets/images/photo4.jpg" data-caption="Always beautiful ❤️">
+                        <img src="assets/images/photo4.jpg" alt="Cynthia memory four" loading="lazy">
+                        <span>Someone</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- VIDEO MEMORY -->
+            <section class="video-section section-padding">
+                <div class="section-heading">
+                    <span class="eyebrow">A MOMENT TO REMEMBER</span>
+                    <h2>A Special <span>Memory</span></h2>
+                    <p>Some moments deserve to be watched more than once.</p>
+                </div>
+
+                <div class="video-container">
+                    <video id="memoryVideo" controls playsinline preload="metadata" poster="assets/images/photo1.jpg">
+                        <source src="assets/videos/memory1.mp4" type="video/mp4">
+                        Your browser does not support this video.
+                    </video>
+                </div>
+            </section>
+
+            <!-- REASONS -->
+            <section class="reasons-section section-padding" id="reasons">
+                <div class="section-heading">
+                    <span class="eyebrow">JUST A FEW REASONS</span>
+                    <h2>Why You Are <span>Special</span></h2>
+                    <p>Tap each card to discover a little reminder.</p>
+                </div>
+
+                <div class="reasons-grid">
+                    <button class="reason-card" data-message="Your smile has a way of making even an ordinary day feel special. ❤️">
+                        <span>01</span>
+                        <strong>Your Smile</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+
+                    <button class="reason-card" data-message="Your beautiful heart is something worth appreciating every day. 💕">
+                        <span>02</span>
+                        <strong>Your Heart</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+
+                    <button class="reason-card" data-message="Your personality makes you wonderfully unique. Never change who you are. 🥰">
+                        <span>03</span>
+                        <strong>Your Personality</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+
+                    <button class="reason-card" data-message="You inspire me to appreciate the little things in life. ❤️">
+                        <span>04</span>
+                        <strong>Your Presence</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+
+                    <button class="reason-card" data-message="Your dreams matter. I hope you keep believing in everything you can become. 🌹">
+                        <span>05</span>
+                        <strong>Your Dreams</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+
+                    <button class="reason-card" data-message="Simply because you are Cynthia. There is nobody else quite like you. 💖">
+                        <span>06</span>
+                        <strong>Simply You</strong>
+                        <small>Tap to reveal</small>
+                    </button>
+                </div>
+            </section>
+
+            <!-- LOVE LETTERS -->
+            <section class="letters-section section-padding" id="letters">
+                <div class="section-heading">
+                    <span class="eyebrow">OPEN WHENEVER YOU NEED A SMILE</span>
+                    <h2>Secret <span>Love Letters</span></h2>
+                    <p>Six little envelopes, each carrying a message from Nicholas.</p>
+                </div>
+
+                <div class="envelopes-grid">
+                    <button class="envelope" data-letter="0">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open When You Miss Me</strong>
+                        <small>A little reminder</small>
+                    </button>
+
+                    <button class="envelope" data-letter="1">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open When You're Sad</strong>
+                        <small>A little comfort</small>
+                    </button>
+
+                    <button class="envelope" data-letter="2">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open When You Need Love</strong>
+                        <small>A warm message</small>
+                    </button>
+
+                    <button class="envelope" data-letter="3">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open When You Smile</strong>
+                        <small>Keep that smile</small>
+                    </button>
+
+                    <button class="envelope" data-letter="4">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open On Your Birthday</strong>
+                        <small>Especially for today</small>
+                    </button>
+
+                    <button class="envelope" data-letter="5">
+                        <span class="envelope-icon">💌</span>
+                        <strong>Open When You Need A Promise</strong>
+                        <small>From Nicholas</small>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ROMANTIC QUESTIONS -->
+            <section class="questions-section section-padding" id="questions">
+                <div class="section-heading">
+                    <span class="eyebrow">JUST YOU AND ME</span>
+                    <h2>A Few Questions From <span>Nicholas</span></h2>
+                    <p>My beautiful Cynthia, answer these honestly, Baby. 😘</p>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-number">QUESTION 01</span>
+                    <h3>Baby, when did you first realise that I was special to you? ❤️</h3>
+                    <div class="answer-options">
+                        <button data-question="0">The first time we talked 🥰</button>
+                        <button data-question="0">When you made me smile 😊</button>
+                        <button data-question="0">I'm still discovering it 💕</button>
+                    </div>
+                    <p class="question-response" id="response0"></p>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-number">QUESTION 02</span>
+                    <h3>If we could escape together for one day, where would you take me? 🌹</h3>
+                    <div class="answer-options">
+                        <button data-question="1">A romantic beach 🏖️</button>
+                        <button data-question="1">A beautiful hotel 🥂</button>
+                        <button data-question="1">Anywhere with you ❤️</button>
+                    </div>
+                    <p class="question-response" id="response1"></p>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-number">QUESTION 03</span>
+                    <h3>What's one thing I do that makes you feel loved? 💗</h3>
+                    <div class="answer-options">
+                        <button data-question="2">Your attention and care 🥹</button>
+                        <button data-question="2">Your funny side 😂</button>
+                        <button data-question="2">The way you treat me 💕</button>
+                    </div>
+                    <p class="question-response" id="response2"></p>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-number">QUESTION 04</span>
+                    <h3>Can you imagine us creating beautiful memories for many years? 💍</h3>
+                    <div class="answer-options">
+                        <button data-question="3">Absolutely yes! ❤️</button>
+                        <button data-question="3">One beautiful day at a time 🥰</button>
+                        <button data-question="3">Let's keep writing our story 💌</button>
+                    </div>
+                    <p class="question-response" id="response3"></p>
+                </div>
+
+                <div class="question-card">
+                    <span class="question-number">QUESTION 05</span>
+                    <h3>Cynthia, do you know how much you mean to Nicholas? 🥺</h3>
+                    <div class="answer-options">
+                        <button data-question="4">More than words can explain ❤️</button>
+                        <button data-question="4">Show me every day, Baby 😘</button>
+                        <button data-question="4">I hope I mean just as much to you 💗</button>
+                    </div>
+                    <p class="question-response" id="response4"></p>
+                </div>
+
+                <div class="nicholas-message">
+                    <h3>One thing I want you to know...</h3>
+                    <p>
+                        Cynthia, I may not always have the perfect words,
+                        but I genuinely appreciate having you in my life.
+                        Keep smiling, my Baby. ❤️
+                        I may not be around but just Take Care
+                    </p>
+                    <span>With love, Nicholas.</span>
+                </div>
+            </section>
+
+            <!-- CYNTHIA'S REPLY -->
+            <section class="reply-section section-padding" id="reply">
+                <div class="reply-container">
+                    <span class="eyebrow">A LITTLE SPACE FOR YOU, BABY</span>
+                    <h2>A Message From <span>Cynthia</span> to Nicholas 💌</h2>
+
+                    <p class="reply-intro">
+                        I've shared my heart with you, my love.
+                        Now I would love to hear what's in yours.
+                    </p>
+
+                    <form id="cynthiaReplyForm">
+                        <label for="cynthiaReply">
+                            My beautiful Cynthia, what would you like to tell me?
+                        </label>
+
+                        <textarea id="cynthiaReply" rows="7" required
+                            placeholder="Dear Nicholas... ❤️&#10;&#10;There is something I want you to know..."></textarea>
+
+                        <button type="submit" class="gold-button">
+                            Save My Message ❤️
+                        </button>
+                    </form>
+
+                    <div id="savedReply" class="saved-reply">
+                        <h3>Your message to Nicholas 💕</h3>
+                        <p id="savedReplyText"></p>
+
+                        <div class="reply-actions">
+                            <button type="button" class="gold-button" id="copyReply">
+                                Copy My Message
+                            </button>
+                            <button type="button" class="outline-button" id="editReply">
+                                Edit Message
+                            </button>
+                        </div>
+                    </div>
+
+                    <p class="reply-note">
+                        A little message from you would mean so much to me.
+                        — Nicholas ❤️
+                    </p>
+                </div>
+            </section>
+
+            <!-- BIRTHDAY CAKE -->
+            <section class="cake-section section-padding" id="cake">
+                <div class="section-heading">
+                    <span class="eyebrow">MAKE A WISH, MY LOVE</span>
+                    <h2>One Special <span>Birthday Wish</span></h2>
+                    <p>Close your eyes, make a wish and blow out your candle. 🎂</p>
+                </div>
+
+                <div class="cake">
+                    <div class="candle">
+                        <div class="flame" id="flame"></div>
+                    </div>
+                    <div class="cake-top"></div>
+                    <div class="cake-middle"></div>
+                    <div class="cake-bottom"></div>
+                </div>
+
+                <button class="gold-button" id="blowCandle">
+                    Blow Out Your Candle 🕯️
+                </button>
+
+                <p id="wishMessage" class="wish-message">
+                    Your wish deserves to come true. ❤️
+                </p>
+            </section>
+
+            <!-- FINAL SURPRISE -->
+            <section class="grand-surprise section-padding" id="grandSurprise">
+                <span class="eyebrow">MADE WITH LOVE BY NICHOLAS</span>
+                <h2>Are You Ready for One Last Surprise, Baby?</h2>
+                <p>There's something special I want you to see. ❤️</p>
+
+                <button class="gold-button" id="finalSurpriseButton">
+                    Open Your Final Surprise 💝
+                </button>
+
+                <div id="grandSurpriseMessage" class="grand-surprise-message">
+                    <div class="final-heart">♥</div>
+                    <h2>Happy Birthday, My Beautiful Cynthia!</h2>
+                    <p>
+                        If I could give you one gift beyond everything else,
+                        it would be the ability to see yourself through my eyes.
+                        Then you would understand just how amazing you are.
+                    </p>
+                    <p>
+                        May your life be filled with laughter, beautiful
+                        opportunities, peace, good health and everything
+                        your heart desires.
+                    </p>
+                    <h3>Keep shining, my Baby. ❤️</h3>
+                    <p class="signature">Forever sending love, Nicholas. 💋</p>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="footer-heart">♥</div>
+            <h2>Made For Cynthia</h2>
+            <p>Every little detail was made with love.</p>
+            <span>Designed with love by Nicholas © 2026</span>
+        </footer>
+
+    </div>
+
+    <!-- LOVE LETTER MODAL -->
+    <div class="modal" id="letterModal" role="dialog" aria-modal="true" aria-labelledby="letterTitle">
+        <div class="modal-content">
+            <button class="modal-close" data-close="letterModal" aria-label="Close">×</button>
+            <div class="modal-heart">💌</div>
+            <span class="eyebrow">A LETTER FROM NICHOLAS</span>
+            <h2 id="letterTitle"></h2>
+            <p id="letterMessage"></p>
+            <div class="modal-signature">With love, Nicholas ❤️</div>
+            <button class="gold-button" data-close="letterModal">Close Letter</button>
+        </div>
+    </div>
+
+    <!-- PHOTO VIEWER -->
+    <div class="photo-viewer" id="photoViewer" role="dialog" aria-modal="true">
+        <button class="photo-close" id="photoClose" aria-label="Close photo">×</button>
+        <button class="photo-arrow previous-photo" id="previousPhoto" aria-label="Previous photo">‹</button>
+        <img id="viewerImage" src="" alt="Memory">
+        <button class="photo-arrow next-photo" id="nextPhoto" aria-label="Next photo">›</button>
+        <p id="viewerCaption"></p>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
